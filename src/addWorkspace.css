@@ -95,6 +95,9 @@
     aspect-ratio: auto;
     position: relative;
     display: block;
+    /* Obsidian styles buttons as centred flexboxes; in WebKit that collapses the spacer below. */
+    align-items: normal;
+    justify-content: normal;
     padding: 0;
     height: auto;
     border: 0;
